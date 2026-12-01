@@ -1,5 +1,7 @@
 # Summit Air — HVAC Field Service CRM (demo)
 
+**Live demo: https://hvac-crm-red.vercel.app** · technician app: https://hvac-crm-red.vercel.app/tech
+
 A portfolio demo of a CRM for heating & cooling contractors. Summit Air is a fictional company; all customers and numbers are generated sample data.
 
 **Stack:** React 19 · TypeScript · Vite · Tailwind CSS v4 · Zustand · Recharts. Data lives in the browser (localStorage), so the demo needs no backend and every visitor gets their own sandbox. Use **Reset demo data** in the sidebar to start over.
